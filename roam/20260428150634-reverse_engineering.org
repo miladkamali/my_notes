@@ -5,3 +5,20 @@
 [[https://www.youtube.com/watch?v=m0XAPRAOJ8A][everything is opensource if you know reverse engineering]]
 [[https://www.youtube.com/watch?v=8vk5z9VAaBQ][every level of reverse engineering explained]]
 [[https://www.youtube.com/watch?v=m0XAPRAOJ8A][every thing is opensource if you know reverse engineering]]
+
+* videos
+** [[https://www.youtube.com/watch?v=8vk5z9VAaBQ][ Every Level of Reverse Engineering Explained ]]
+Tools Summary by LevelLevelFocusTools Mentioned
+1. Strings Quick text & metadata extraction strings, less
+2. Static Analysis Reading assembly & pseudo-C without running codestrings, objdump, IDA, Ghidra
+3. Dynamic AnalysisLive debugging & memory inspection GDB, GEF
+4. Symbolic ExecutionAutomated path-solving via math constraints angr, Ghidra
+5. Real-World Bug HuntingFirmware extraction & vulnerability auditingstrings, Binwalk, Ghidra
+* tools we use for reverse engineering
+** strings
+for checking strings inside of the binary
+** objdump
+** IDA
+** [[https://github.com/nationalsecurityagency/ghidra][Ghidra]]
+** [[https://github.com/refirmlabs/binwalk][binwalk]]
+** [[https://github.com/angr/angr][angr]]
