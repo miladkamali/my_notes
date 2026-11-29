@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID:       3d3e7bfb-a1a3-4db6-9de3-c55249b73fe6
+:END:
+#+title: ai research
+* image generation
+** [[https://arxiv.org/abs/2611.24738][Jeveration: System One Models Now Generate]]
+https://github.com/Carol-lyh/Jeveration
+https://huggingface.co/papers/2611.24738
+
+https://www.youtube.com/shorts/SvxJlmMe0Uo
+https://www.youtube.com/watch?v=PKkjUUyI_yk
+

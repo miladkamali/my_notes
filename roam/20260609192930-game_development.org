@@ -15,3 +15,4 @@ https://box2d.org/documentation3d/
 ** fyrox
 * videos
 ** [[https://www.youtube.com/watch?v=izmerCF18eM][ How 8-bit games trick your brain into seeing depth ]]
+** [[https://www.youtube.com/watch?v=REzxBzQlhuc][ What makes a good 2d platformer? ]]
