@@ -84,6 +84,7 @@
 ** [[https://www.youtube.com/@Rustfully/videos][Rustfully basic tutorials]]
 ** [[https://www.youtube.com/watch?v=j3OHppIYbO4&pp=ugUHEgVlbi1VUw%3D%3D][ I Spent 1 Week Learning to Code Shaders with Bevy & Rust ]]
 ** [[https://www.youtube.com/watch?v=NHugujESp_s][100 TB saved by cloud flare]]
+** [[https://www.youtube.com/watch?v=IXBaXyLdrTA][ Why Hello World in Rust is 200 times bigger than in C, and why it isn't ]]
 ** conferances
 *** [[https://www.youtube.com/playlist?list=PLH6-VpZ3SvUWox7mJDLNCu_E0gl7a-fP3][euro rust]]
 
@@ -343,3 +344,5 @@ add ~/.cargo/config.toml
 rustflags=["-Z","threads=8"]
 * [[https://www.youtube.com/watch?v=d_UKbQBlwOU][ Rust Channels - Patterns and Best Practices ]]
 * [[https://www.youtube.com/watch?v=zRRSerGaa9A][ 5 weekend Rust projects that will teach you more than any course ]]
+* rust ui
+** [[https://www.youtube.com/watch?v=NtUkr_z7l84][ Getting started with Rust 🦀 2021: 7a. Building a GUI app in Rust [Part A] ]]
