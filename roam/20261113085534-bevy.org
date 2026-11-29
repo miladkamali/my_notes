@@ -46,6 +46,8 @@ https://github.com/bones-ai/bevy-2d-shooter/tree/main
 *** [[https://www.youtube.com/watch?v=Yb3vInxzKGE][ Rust Bevy Tutorial 1/3 - GameDev from Scratch!!! ]]
 *** [[ https://www.youtube.com/watch?v=4nEUX2hf2ZI][  Rust Bevy Tutorial 3/3 - Enemy Formation & Attack ]]
 ** [[https://youtu.be/5mayFhgIpQY?si=frqEcX8rE-hUbFyA][ These Optimizations Doubled My Voxel Engine FPS ]]
+** gta
+*** [[https://www.youtube.com/watch?v=Dk0wmAuejrw][ I Made My Own GTA in Under 1 MB ]]
 * useful
 ** [[https://bevy.org/examples/games/loading-screen/][loading-screen]]
 https://www.youtube.com/watch?v=4uASkH-FUWk
