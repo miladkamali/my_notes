@@ -1,0 +1,46 @@
+:PROPERTIES:
+:ID:       5449e06d-6aeb-4099-9d10-a3d71e3369f3
+:END:
+#+title: android game development
+* basic setup
+** android side
+*** install android studio
+*** android home
+in my linux
+export ANDROID_HOME="$HOME/Android/Sdk"
+export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+*** android ndk
+export ANDROID_NDK_HOME="$HOME/Android/Sdk/ndk/28.2.13676358"
+export ANDROID_NDK_ROOT="$ANDROID_NDK_HOME"
+export PATH="$ANDROID_NDK_HOME:$PATH"
+*** android comandline tools
+#+begin_src bash
+  cd /tmp
+curl -fsSL -o commandlinetools.zip \
+  https://dl.google.com/android/repository/commandlinetools-linux-15859902_latest.zip
+echo "4e4c464f145a7512b57d088ac6c278c03c9eea610886b35a5e0804e74eedf583  commandlinetools.zip" | sha256sum -c
+unzip -q commandlinetools.zip
+mkdir -p "$HOME/Android/Sdk/cmdline-tools"
+rm -rf "$HOME/Android/Sdk/cmdline-tools/latest"
+mv cmdline-tools "$HOME/Android/Sdk/cmdline-tools/latest"
+#+end_src
+add the following to the ~/.bashrc
+
+export ANDROID_HOME="$HOME/Android/Sdk"
+export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+*** install gradle
+#+begin_src bash
+  mkdir -p "$HOME/opt"
+  cd /tmp
+  curl -fsSL -o gradle-9.9.3-bin.zip \
+    https://services.gradle.org/distributions/gradle-9.9.3-bin.zip
+  echo "4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b  gradle-9.9.3-bin.zip" | sha256sum -c
+  unzip -q gradle-9.9.3-bin.zip -d "$HOME/opt"
+#+end_src
+add the following to bashrc
+
+export GRADLE_HOME="$HOME/opt/gradle-9.9.3"
+export PATH="$GRADLE_HOME/bin:$PATH"
+** rust side
+rustup target add aarch64-linux-android
+cargo install --locked cargo-ndk
