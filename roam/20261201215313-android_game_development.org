@@ -44,3 +44,4 @@ export PATH="$GRADLE_HOME/bin:$PATH"
 ** rust side
 rustup target add aarch64-linux-android
 cargo install --locked cargo-ndk
+** [[https://share.gemini.google/BBKKUrx6aKl9][bevy explanation from gemeni]]
