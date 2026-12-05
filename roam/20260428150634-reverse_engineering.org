@@ -26,3 +26,17 @@ for checking strings inside of the binary
 ** [[https://github.com/nationalsecurityagency/ghidra][Ghidra]]
 ** [[https://github.com/refirmlabs/binwalk][binwalk]]
 ** [[https://github.com/angr/angr][angr]]
+* websites
+** picoCTF
+https://learn.cylabacademy.org/library?page=1
+mzkamali
+milad.kamali.home@gmail.com
+$CXAk"U"M+6kxDh
+** CTFlearn
+mzkamali
+milad.kamali.home@gmail.com
+WbN_=5!TCFa9c~i
+
+https://ctflearn.com/
+** crackme.one
+** tryHackme

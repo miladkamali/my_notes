@@ -159,3 +159,28 @@ sudo mount -t tmpfs -o rw,size=2G tmpfs /mnt/ramdisk
 ** progressbar
 [[https://www.youtube.com/watch?v=U4CzyBXyOms][ Creating an Animated Progress Bar from scratch in Bash to batch-process files! ]]
  [[https://www.youtube.com/watch?v=r2rbAvXMcXQ][ Creating a PERSISTENT Progress Bar on the Terminal with Bash! v2 Progress Bar ]]
+* networking setup
+** fedora
+nmcli connection show
+nmcli -f NAME,UUID,TYPE,DEVICE,FILENAME connection show
+
+nmcli connection modify "Wired connection 1" \
+  connection.interface-name ens18 \
+  connection.autoconnect yes \
+  ipv4.method manual \
+  ipv4.addresses 46.245.89.5/28 \
+  ipv4.gateway 46.245.89.1 \
+  ipv4.route-metric 100 \
+  ipv4.dns 178.22.122.100 \
+  ipv4.ignore-auto-dns yes \
+  ipv6.method disabled
+nmcli connection up "Wired connection 1"
+
+
+nmcli connection modify "Wired connection 1" ipv4.dns 178.22.122.100 ipv4.ignore-auto-dns yes
+
+nmcli connection up "Wired connection 1"
+
+resolvectl status ens18
+
+hostnamectl set-hostname YOUR-NAME
